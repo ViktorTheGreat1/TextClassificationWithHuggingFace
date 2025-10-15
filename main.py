@@ -24,4 +24,4 @@ if response.status_code == 200:
         percentage = score * 100
         print(f"{label}: {percentage:.0f}%")
 else:
-    print(f"Error: {response.status_code}\nMessage: {response.text}")
+   print(f"Error: {response.status_code}\nMessage: {response.text}")
